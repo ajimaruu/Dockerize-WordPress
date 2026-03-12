@@ -28,8 +28,8 @@ WordPress dapat diakses melalui browser dan terhubung dengan MySQL serta Redis m
 1. Clone repository
 
 ```
-git clone https://github.com/username/wordpress-docker-compose.git
-cd wordpress-docker-compose
+git clone https://github.com/ajimaruu/Dockerize-WordPress.git 
+cd Dockerize-WordPress
 ```
 
 2. Jalankan Docker Compose
@@ -76,19 +76,6 @@ Output:
 ```
 PONG
 ```
-
-### Test Data Persistence
-
-Restart container:
-
-```
-docker compose down
-docker compose up -d
-```
-
-Data WordPress harus tetap ada.
-
----
 
 # ❓ Jawaban Pertanyaan
 
