@@ -77,6 +77,20 @@ Output:
 PONG
 ```
 
+## 📸 Screenshots
+
+### WordPress Installation
+![install](screenshots/install.png)
+
+### WordPress Dashboard
+![dashboard](screenshots/dashboard.png)
+
+### Docker Containers
+![docker](screenshots/docker-ps.png)
+
+### Redis Test
+![redis](screenshots/redis.png)
+
 # ❓ Jawaban Pertanyaan
 
 ### 1. Kenapa perlu volume untuk MySQL?
